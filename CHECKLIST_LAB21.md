@@ -32,11 +32,11 @@ Hướng dẫn chi tiết: [HUONG_DAN_LAB21.md](HUONG_DAN_LAB21.md) · Notebook:
 ## Đưa kết quả về máy
 - [x] Tải `lab21_results.zip` từ Output của Kaggle → giải nén đè `results/` và `submission/` vào repo local
       (lưu ý: `submission/mask_audit.md` trên Kaggle là bản mới sinh; giữ phần nhận xét của bạn)
-- [ ] Upload `lab21_adapter.zip` + GGUF (Q4_K_M) lên HF/Drive, dán link vào REPORT
+- [x] Upload `lab21_adapter.zip` + GGUF (Q4_K_M) lên HF/Drive, dán link vào REPORT
 
 ## Nộp
 - [x] Hoàn thiện `submission/REPORT.md` (không còn `[điền …]`, ghi "Công cụ AI đã dùng: Claude Code")
 - [x] `python verify.py` không còn `FAIL`
-- [ ] Commit + push `results/`, `submission/`, `TEAM.md` (không commit adapter/GGUF/token)
-- [ ] Repo public hoặc mời GV/TA
+- [x] Commit + push `results/`, `submission/`, `TEAM.md` (không commit adapter/GGUF/token)
+- [x] Repo public hoặc mời GV/TA
 - [ ] Nộp link repo lên LMS trước 23h59

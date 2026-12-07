@@ -3,7 +3,7 @@
 Nhóm: Trần Minh Đức (cá nhân) · Máy: Kaggle GPU T4 (train: 1 × T4; eval CP3: 2 × T4 chạy song song) · Adapter: live do nhóm train
 Đường: LogiX · Model: Qwen/Qwen3-0.6B
 Repo: K5-L3B-Track3-Day21-TranMinhDuc-2A202603977-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF: output của notebook Kaggle https://www.kaggle.com/code/tranminhduc230204/lab21-lora-sft (`lab21_adapter.zip`, `n21-Q4_K_M.gguf`) · Công cụ AI đã dùng: Claude Code (dựng notebook Kaggle, chạy lệnh, gỡ lỗi OOM, soạn nháp báo cáo; số liệu lấy từ `results/`)
+Link adapter / GGUF: https://www.kaggle.com/datasets/tranminhduc230204/lab21-qwen3-lora-gguf (Kaggle Dataset public: `lab21_adapter/adapters/n21-lora/`, `n21-Q4_K_M.gguf`) · Công cụ AI đã dùng: Claude Code (dựng notebook Kaggle, chạy lệnh, gỡ lỗi OOM, soạn nháp báo cáo; số liệu lấy từ `results/`)
 
 ## 1 · Mask audit
 Ở mode `decision` chỉ 37 / 1194 token (3.1%) của dòng mẫu A-0002 mang loss: đúng một khối `<tool_call>…</tool_call><|im_end|>` là quyết định cuối. System prompt, câu hỏi user, các lượt assistant trước và mọi `<tool_response>` đều bị loại. Tool result là dữ liệu do môi trường trả về, không phải lời của model; nếu tính loss (mode `everything`: 1194 / 1194 token, `tool results supervised = True`) model sẽ học cách tự bịa observation. Prompt lúc inference là prefix của text lúc train (`True`).
